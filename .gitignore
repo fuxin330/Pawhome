@@ -1,0 +1,7 @@
+runtime/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.db-journal
+*.log
+node_modules/

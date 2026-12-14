@@ -1,0 +1,30 @@
+爪伴 Paw Home · 演示宠物照片来源
+====================================
+
+这些照片仅用于软件工程课程演示，不代表真实待领养动物。
+来源：Unsplash 免费图库（https://unsplash.com/license），已下载到本地，运行时不依赖外网。
+正式上线请替换为救助机构实拍，并取得拍摄者/机构授权。
+
+猫：
+cat-01.jpg  https://images.unsplash.com/photo-1518791841217-8f162f1e1131
+cat-02.jpg  https://images.unsplash.com/photo-1495360010541-f48722b34f7d
+cat-03.jpg  https://images.unsplash.com/photo-1573865526739-10659fec78a5
+cat-04.jpg  https://images.unsplash.com/photo-1592194996308-7b43878e84a6
+cat-05.jpg  https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba
+cat-06.jpg  https://images.unsplash.com/photo-1494256997604-768d1f608cac
+cat-07.jpg  https://images.unsplash.com/photo-1543852786-1cf6624b9987
+cat-08.jpg  https://images.unsplash.com/photo-1529778873920-4da4926a72c2
+cat-09.jpg  https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e
+cat-10.jpg  https://images.unsplash.com/photo-1574158622682-e40e69881006
+
+狗：
+dog-01.jpg  https://images.unsplash.com/photo-1552053831-71594a27632d
+dog-02.jpg  https://images.unsplash.com/photo-1587300003388-59208cc962cb
+dog-03.jpg  https://images.unsplash.com/photo-1543466835-00a7907e9de1
+dog-04.jpg  https://images.unsplash.com/photo-1517849845537-4d257902454a
+dog-05.jpg  https://images.unsplash.com/photo-1558788353-f76d92427f16
+dog-06.jpg  https://images.unsplash.com/photo-1561037404-61cd46aa615b
+dog-07.jpg  https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48
+dog-08.jpg  https://images.unsplash.com/photo-1537151608828-ea2b11777ee8
+dog-09.jpg  https://images.unsplash.com/photo-1588943211346-0908a1fb0b01
+dog-10.jpg  https://images.unsplash.com/photo-1530281700549-e82e7bf110d6

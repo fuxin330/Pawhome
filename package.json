@@ -1,0 +1,17 @@
+{
+  "name": "paw-home-pet-adoption",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "爪伴·宠物领养与救助信息平台（Node.js + SQLite，零第三方依赖）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node tests/api-test.js",
+    "reset": "node reset-demo.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
